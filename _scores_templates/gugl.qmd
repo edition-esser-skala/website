@@ -5,7 +5,7 @@ composer_data:
     first: Matthäus
   born:
     date: ca. 1683
-    location: Techlovice, Czech Republic
+    location: Těchlovice, Czech Republic
   died:
     date: 1721-04-14
     location: Salzburg, Austria
@@ -21,5 +21,6 @@ composer_data:
   archive:
     imslp: Gugl,_Matthäus
   cv:
-    By 1705 at the latest, Gugl was a member of the court musicians in Salzburg. He was probably a student of Johann Baptist Samber, whose successor as cathedral organist in Salzburg he became in 1717. Gugle belonged to the “Salzburger Theoretikerkreis” which consisted of court and cathedral musicians.
+    Matthäus Gugl was born around 1683 in Těchlovice (Czech Republic). Nothing is known about his early years; he is first mentioned in Salzburg in 1705 as a salaried court musician. While he is not listed in the registers of the Benedictine University, he likely received instruction from Johann Baptist Samber (1654–1717) and Heinrich Ignaz Franz Biber (1644–1704). After Samber's death in 1717, Gugl succeeded him as organist of the cathedral chapter; he also served as organist at the hospital church in Mülln, at St. Johannes am Imberg, and at the Loretto Church; and taught at the Kapellhaus. A daughter was born from his marriage that same year. A trip to Vienna to further his organ playing is also documented. Gugl died just four years later, on 17 April 1721, and was buried in the cemetery of St. Peter's Church.
+    Our publication *The sacred vocal music of Matthäus Gugl (1683–1721). Including a thematic catalogue of his works* (ISMN: 979-0-700499-16-7), provides first editions of Gugl's sacred vocal music, i.e., *Corona stellarum duodecim* GuglW 2, *Missa Sanctissimæ Trinitatis* GuglW 3, and *Quæ est ista* GuglW 4. Performance materials for these works are freely available below. In addition, the publication includes a thematic catalogue of Gugl's works (entitled “GuglW”) that describes all sources known as of 2026. Our work is available [online](https://codeberg.org/edition-esser-skala/gugl-sacred-vocal-music/releases/download/v1.0.0/preface.pdf) and [in print](https://www.amazon.de/dp/B0HRFZXWRG).
 ---
