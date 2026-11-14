@@ -2,7 +2,6 @@
 title: Quarterly update Q2/2024
 date: 2024-06-30
 categories: [editions, performances]
-description: Eybler · Haydn M · Tůma · Werner
 description: New focus areas · Eybler · Haydn M · Tůma · Werner · Performances
 ---
 
