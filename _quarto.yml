@@ -113,9 +113,16 @@ website:
 format:
   html:
     theme:
-      - flatly
-      - brand
-      - styling.scss
+      light:
+        - flatly
+        - brand
+        - styling.scss
+      dark:
+        - darkly
+        - brand
+        - styling.scss
+        - styling-dark.scss
+    respect-user-color-scheme: true
     toc: true
     grid:
       sidebar-width: 350px

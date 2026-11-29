@@ -1,0 +1,20 @@
+/*-- scss:defaults --*/
+$input-bg: #333;
+$input-color: rgb(52, 152, 219);
+$input-focus-color: rgb(52, 152, 219);
+$input-placeholder-color: rgb(34, 34, 34);
+
+
+/*-- scss:rules --*/
+
+table.overview-table thead {
+  background-color: #333;
+}
+
+.composer-details {
+  background-color: #333;
+}
+
+.breadcrumb {
+  background-color: inherit;
+}

@@ -16,7 +16,9 @@ color:
   palette:
     white: "#FFFFFF"
     black: "#151515"
-    red: rgb(212, 0, 0)
+    bg-dark: rgb(34, 34, 34)
+    link-light: rgb(212, 0, 0)
+    link-dark: rgb(52, 152, 219)
   primary: black
 
 typography:
@@ -33,7 +35,13 @@ typography:
     size: 1.1rem
   monospace:
     family: Fira Code
-    color: black
-    background-color: white
+    color: 
+      light: black
+      dark: white
+    background-color: 
+      light: white
+      dark: bg-dark
   link:
-    color: red
+    color: 
+      light: link-light
+      dark: link-dark
